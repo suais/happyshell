@@ -1,0 +1,10 @@
+.workbuddy/
+__pycache__/
+*.pyc
+_desc*.txt
+_check*.js
+_fix*.py
+_count*.py
+node_modules/
+.DS_Store
+Thumbs.db
